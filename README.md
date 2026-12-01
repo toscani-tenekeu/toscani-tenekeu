@@ -2,4 +2,4 @@
 
 I love computer science and i stream games sometimes..
 
-Business contact: `hello@toscani-tenekeu.com` or `toscani.ceo@kmerhosting.com`
+Say hi: `hello@toscani-tenekeu.com` or `toscani.ceo@kmerhosting.com`
